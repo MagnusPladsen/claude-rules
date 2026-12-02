@@ -58,6 +58,7 @@ Update later with `git -C ~/.claude/rules pull`. Rules load at session start.
 | `no-auto-push` | Never push unless asked |
 | `plan-refinement` | Plan quality in plan mode |
 | `dotfiles-docs` | Keep the dotfiles README in sync |
+| `session-names` | Name sessions `#NNN, recap` or `PR NNN, recap` |
 
 ## Integrations
 
