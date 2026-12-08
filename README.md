@@ -55,6 +55,7 @@ Update later with `git -C ~/.claude/rules pull`. Rules load at session start.
 | `testing-conventions` | Testing standards |
 | `commit-conventions` | Commit through the `/commit` skill |
 | `pr-conventions` | Pull request standards |
+| `pr-comments` | Short, grouped PR comments |
 | `no-auto-push` | Never push unless asked |
 | `plan-refinement` | Plan quality in plan mode |
 | `dotfiles-docs` | Keep the dotfiles README in sync |
